@@ -4,7 +4,7 @@ page-layout: full
 ---
 
 
-We develop and apply new demographic methods. We are the authors of the book [Bayesian Demographic Estimation and Forecasting](https://www.routledge.com/Bayesian-Demographic-Estimation-and-Forecasting/Bryant-Zhang/p/book/9780367571368), and the developers of the R package [bage](https://CRAN.R-project.org/package=bage).
+We develop and apply new, statistically-rigorous demographic methods. We are the authors of the book [Bayesian Demographic Estimation and Forecasting](https://www.routledge.com/Bayesian-Demographic-Estimation-and-Forecasting/Bryant-Zhang/p/book/9780367571368) and the developers of the R package [bage](https://CRAN.R-project.org/package=bage).
 
 Our methods work with
 
@@ -14,11 +14,12 @@ Our methods work with
 
 We help organizations with
 
-- building analysis pipelines, and
+- building analysis pipelines,
+- training, and
 - one-off analyses.
 
 Current projects include
 
-- redesigning the UK population estimation system,
-- estimating historical Māori populations, and
+- small area population estimation in the Philippines,
+- reconstructing historical Māori populations from incomplete data, and
 - measuring life expectancy for First Nations Australians.
