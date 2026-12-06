@@ -2,6 +2,13 @@
 title: "Selected Papers"
 ---
 
+##### Sub-national life expectancies for First Nations and non-Indigenous Australians, using admin data
+Australian Institute of Health and Welfare. (2026). A longitudinal approach to estimating life expectancy for Aboriginal and Torres Strait Islander people and non-Indigenous Australians (Catalogue no. IHW 320).
+
+<https://doi.org/10.25816/qh41-fm36>{target="_blank" rel="noopener noreferrer"}
+
+---
+
 ##### Bayesian estimation of COVID-19 excess deaths over multiple years
 Bryant J., Dunstan K., Senanayake P.,  Varn L., Zhang J. 2026. **Estimating COVID-19 excess mortality during and after the pandemic: A Bayesian model, with an application to New Zealand**. *Demographic Research* 55(17): 491-532
 
